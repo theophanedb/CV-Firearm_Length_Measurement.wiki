@@ -1,4 +1,4 @@
-### Salient Object Detection aims at accurately and uniformly detecting objects that grab human attention in images.
+**Salient Object Detection aims at accurately and uniformly detecting objects that grab human attention in images**
 
 It has many applications in segmentation : SOD algorithms always return a black & white mask that is very useful to segment the image.
 

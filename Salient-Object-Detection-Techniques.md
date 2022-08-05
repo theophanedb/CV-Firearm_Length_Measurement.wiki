@@ -20,3 +20,6 @@ These methods can be found in those benchmarking analysis papers :
 [link2]: https://arxiv.org/abs/2105.03053v1
 
 ## Why did I choose SCRN ?
+
+In terms of accuracy of the result and speed of execution, SCRN was the best trade-off. 
+All of those algorithms were trained on a variety of images, not only on guns images. So it is obviously not prefect and mistakes can happen. But, as they are Salient Object Detector, if the picture is good enough (with as few surrounding objects as possible), the gun will be well detected.

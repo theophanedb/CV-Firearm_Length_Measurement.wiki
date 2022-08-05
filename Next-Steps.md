@@ -1,10 +1,10 @@
 ## **Finding ways to detect the reference object**
-To compute the overall length of a weapon, after finding its length in pixels, we need to compare its size with the one of a reference object whose exact size is known in millimeters.
+To compute the overall length of a weapon, after finding its length in pixels, we need to compare its size with the one of a [reference object](https://pyimagesearch.com/2016/03/28/measuring-size-of-objects-in-an-image-with-opencv/) whose exact size is known in millimeters.
 Currently, this part is not implemented, so the only thing we get from the algo is the overall length in pixels.
 
 **Ideas** 🔽 
 - Canny edges & Hough Transform to detect a rectangle (suppose we use a credit card as a reference object)
-- Features matching
+- [Features matching](https://docs.opencv.org/4.x/dc/dc3/tutorial_py_matcher.html)
 - Convolution between the image and a filter with the shape of the reference object (computationally tricky because the scale and the orientation of the object in the image may vary) 
 - Building a deep learning model to detect the reference object (it would take much more time to create the dataset, train the model, etc.)
 
